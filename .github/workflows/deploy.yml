@@ -6,7 +6,7 @@ on:
 
 jobs:
   deploy:
-    uses: PET-PROJECTSS/PET_PROJECTS.ACTIONS/.github/workflows/deploy.yml@main
+    uses: PET-PROJECTSS/PET_PROJECTS.ACTIONS/.github/workflows/deploy.yml@e1fe571
     with:
       project_path: /opt/projects/trigger-bot
       service_name: TRIGGER_BOT_TG
